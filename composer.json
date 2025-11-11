@@ -1,0 +1,7 @@
+{
+  "name": "earnbot/telegram",
+  "description": "A simple PHP Telegram bot using webhook and JSON storage.",
+  "require": {
+    "php": ">=8.0"
+  }
+}
